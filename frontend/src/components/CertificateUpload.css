@@ -1,0 +1,180 @@
+.certificate-upload {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.certificate-upload h2 {
+  margin: 0 0 0.5rem 0;
+  color: #2d3748;
+  font-size: 2rem;
+}
+
+.description {
+  color: #718096;
+  margin: 0 0 2rem 0;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+
+.upload-form {
+  background: #f7fafc;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.required {
+  color: #e53e3e;
+}
+
+.file-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px dashed #cbd5e0;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.file-input:hover {
+  border-color: #667eea;
+  background: #f7fafc;
+}
+
+.help-text {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.875rem;
+  color: #718096;
+}
+
+.selected-file {
+  margin: 0.5rem 0 0 0;
+  font-size: 0.875rem;
+  color: #667eea;
+  font-weight: 600;
+}
+
+.error-message {
+  padding: 1rem;
+  background: #fed7d7;
+  color: #742a2a;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.success-message {
+  padding: 1rem;
+  background: #c6f6d5;
+  color: #22543d;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.analysis-preview {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-top: 1.5rem;
+  border: 2px solid #667eea;
+}
+
+.analysis-preview h3 {
+  margin: 0 0 1rem 0;
+  color: #2d3748;
+}
+
+.analysis-summary {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.analysis-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.analysis-item:last-child {
+  border-bottom: none;
+}
+
+.analysis-item .label {
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.analysis-item .value {
+  color: #2d3748;
+  font-weight: 600;
+}
+
+.value.score-good {
+  color: #38a169;
+}
+
+.value.score-fair {
+  color: #d69e2e;
+}
+
+.value.score-poor {
+  color: #e53e3e;
+}
+
+.value.status-healthy {
+  color: #38a169;
+  text-transform: capitalize;
+}
+
+.value.status-warning {
+  color: #d69e2e;
+  text-transform: capitalize;
+}
+
+.value.status-critical,
+.value.status-expired {
+  color: #e53e3e;
+  text-transform: capitalize;
+}
+
+.issues-preview {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #fed7d7;
+  border-radius: 8px;
+}
+
+.issues-preview strong {
+  color: #742a2a;
+}
+
+.issues-preview ul {
+  margin: 0.5rem 0 0 0;
+  padding-left: 1.5rem;
+}
+
+.issues-preview li {
+  color: #742a2a;
+  margin-bottom: 0.25rem;
+}
+
+.form-actions {
+  margin-top: 1.5rem;
+  text-align: right;
+}

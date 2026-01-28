@@ -1,0 +1,189 @@
+# QuantumGuard Configuration File
+# Place this file in your application root directory
+
+# Application Information
+application:
+  name: "My Application"
+  version: "1.0.0"
+  framework: "react"  # react, vue, angular, flask, django, express, etc.
+
+# Encryption Layers Configuration
+layers:
+  browser:
+    encryptionType: "TLS 1.3"
+    enabled: true
+    description: "Browser to Frontend encryption"
+
+  frontend:
+    encryptionType: "Kyber-768"
+    enabled: true
+    description: "Frontend to Backend encryption"
+
+  backend:
+    encryptionType: "AES-256-GCM"
+    enabled: true
+    description: "Backend to Database encryption"
+
+# Input Fields Configuration
+# These are fields that users input (forms, API inputs, etc.)
+inputFields:
+  - name: "username"
+    type: "text"
+    page: "/login"
+    encrypted: true
+    encryptionType: "TLS 1.3"
+    encryptionSide: "client"  # client or server
+    sensitivity: "medium"     # low, medium, high, critical
+
+  - name: "password"
+    type: "password"
+    page: "/login"
+    encrypted: true
+    encryptionType: "Kyber-768"
+    encryptionSide: "client"
+    sensitivity: "critical"
+
+  - name: "email"
+    type: "email"
+    page: "/signup"
+    encrypted: true
+    encryptionType: "TLS 1.3"
+    encryptionSide: "client"
+    sensitivity: "medium"
+
+  - name: "creditCard"
+    type: "text"
+    page: "/checkout"
+    encrypted: true
+    encryptionType: "Kyber-768"
+    encryptionSide: "client"
+    sensitivity: "critical"
+
+  - name: "cvv"
+    type: "text"
+    page: "/checkout"
+    encrypted: true
+    encryptionType: "Kyber-768"
+    encryptionSide: "client"
+    sensitivity: "critical"
+
+  - name: "address"
+    type: "textarea"
+    page: "/checkout"
+    encrypted: true
+    encryptionType: "AES-256-GCM"
+    encryptionSide: "server"
+    sensitivity: "medium"
+
+# Output Fields Configuration
+# These are fields/files that your application saves or sends
+outputFields:
+  - name: "userProfile"
+    type: "object"
+    destination: "Database"
+    table: "users"
+    column: "profile_data"
+    encrypted: true
+    encryptionType: "AES-256-GCM"
+    encryptionSide: "server"
+    dataSize: "2.3 KB"
+    sensitivity: "high"
+
+  - name: "paymentInfo"
+    type: "object"
+    destination: "Database"
+    table: "payments"
+    column: "payment_encrypted"
+    encrypted: true
+    encryptionType: "Kyber-768"
+    encryptionSide: "server"
+    dataSize: "512 B"
+    sensitivity: "critical"
+
+  - name: "sessionToken"
+    type: "string"
+    destination: "Client"
+    encrypted: true
+    encryptionType: "TLS 1.3"
+    encryptionSide: "server"
+    dataSize: "128 B"
+    sensitivity: "high"
+
+  - name: "analyticsReport.pdf"
+    type: "file"
+    destination: "User Download"
+    encrypted: true
+    encryptionType: "AES-256-GCM"
+    encryptionSide: "client"
+    dataSize: "1.2 MB"
+    sensitivity: "medium"
+
+  - name: "monthlyReport.xlsx"
+    type: "file"
+    destination: "User Download"
+    encrypted: true
+    encryptionType: "AES-256-GCM"
+    encryptionSide: "server"
+    dataSize: "850 KB"
+    sensitivity: "medium"
+
+  - name: "backupData.zip"
+    type: "file"
+    destination: "Cloud Storage"
+    encrypted: true
+    encryptionType: "AES-256-GCM"
+    encryptionSide: "server"
+    dataSize: "15 MB"
+    sensitivity: "high"
+
+# Database Configuration (optional)
+database:
+  type: "postgresql"  # postgresql, mysql, mongodb, etc.
+  encryptionAtRest: true
+  encryptionKey: "env:DB_ENCRYPTION_KEY"  # Reference to environment variable
+
+# API Endpoints (optional)
+apiEndpoints:
+  - path: "/api/auth/login"
+    method: "POST"
+    encryption: "TLS 1.3"
+    requiresAuth: false
+
+  - path: "/api/user/profile"
+    method: "GET"
+    encryption: "TLS 1.3"
+    requiresAuth: true
+
+  - path: "/api/payment/process"
+    method: "POST"
+    encryption: "Kyber-768"
+    requiresAuth: true
+    sensitive: true
+
+# Certificate Management
+certificates:
+  autoRenew: true
+  renewBeforeDays: 30
+  provider: "letsencrypt"  # letsencrypt, custom, etc.
+
+# Key Rotation Policy
+keyRotation:
+  enabled: true
+  rotationInterval: "90d"  # days
+  autoRotate: true
+
+# Monitoring and Alerts
+monitoring:
+  enabled: true
+  alertOnUnencrypted: true
+  alertOnWeakEncryption: true
+  logEncryptionEvents: true
+
+# Compliance
+compliance:
+  standards:
+    - "PCI-DSS"
+    - "HIPAA"
+    - "GDPR"
+  auditLog: true
+  dataRetention: "7 years"

@@ -1,0 +1,356 @@
+{
+  "demo-app-001": {
+    "id": "demo-app-001",
+    "name": "Demo E-commerce Application",
+    "url": "https://demo-shop.example.com",
+    "description": "Demonstration application with quantum-ready encryption",
+    "icon": "\ud83d\udecd\ufe0f",
+    "server": "demo.server.local:22",
+    "webServer": "nginx",
+    "framework": "react",
+    "status": "active",
+    "ssh": {
+      "host": "demo.server.local",
+      "port": 22,
+      "username": "demo",
+      "authMethod": "key"
+    },
+    "appPath": "/var/www/demo-shop",
+    "configFileName": "quantumguard.yaml",
+    "createdAt": "2025-11-14T20:12:25.334041",
+    "lastUpdated": "2025-11-14T20:12:25.334180",
+    "inputFields": 5,
+    "outputFields": 6,
+    "encryptedFields": 10,
+    "quantumProof": 3,
+    "layers": {
+      "browser": "secure",
+      "frontend": "quantum-proof",
+      "backend": "secure"
+    },
+    "fieldData": {
+      "inputFields": [
+        {
+          "id": 1,
+          "fieldName": "username",
+          "fieldType": "text",
+          "page": "/login",
+          "encrypted": true,
+          "encryptionType": "TLS 1.3",
+          "encryptionSide": "client",
+          "timestamp": "2025-11-14T20:12:25.334181"
+        },
+        {
+          "id": 2,
+          "fieldName": "password",
+          "fieldType": "password",
+          "page": "/login",
+          "encrypted": true,
+          "encryptionType": "Kyber-768",
+          "encryptionSide": "client",
+          "timestamp": "2025-11-14T20:12:25.334182"
+        },
+        {
+          "id": 3,
+          "fieldName": "email",
+          "fieldType": "email",
+          "page": "/register",
+          "encrypted": true,
+          "encryptionType": "Kyber-768",
+          "encryptionSide": "client",
+          "timestamp": "2025-11-14T20:12:25.334183"
+        },
+        {
+          "id": 4,
+          "fieldName": "creditCard",
+          "fieldType": "text",
+          "page": "/checkout",
+          "encrypted": true,
+          "encryptionType": "Kyber-768",
+          "encryptionSide": "client",
+          "timestamp": "2025-11-14T20:12:25.334184"
+        },
+        {
+          "id": 5,
+          "fieldName": "address",
+          "fieldType": "textarea",
+          "page": "/checkout",
+          "encrypted": true,
+          "encryptionType": "AES-256-GCM",
+          "encryptionSide": "server",
+          "timestamp": "2025-11-14T20:12:25.334185"
+        }
+      ],
+      "outputFields": [
+        {
+          "id": 1,
+          "fieldName": "userProfile",
+          "fieldType": "object",
+          "destination": "Database",
+          "encrypted": true,
+          "encryptionType": "AES-256-GCM",
+          "encryptionSide": "server",
+          "dataSize": "2.3 KB"
+        },
+        {
+          "id": 2,
+          "fieldName": "paymentInfo",
+          "fieldType": "object",
+          "destination": "Database",
+          "encrypted": true,
+          "encryptionType": "Kyber-768",
+          "encryptionSide": "server",
+          "dataSize": "512 B"
+        },
+        {
+          "id": 3,
+          "fieldName": "orderHistory",
+          "fieldType": "array",
+          "destination": "Database",
+          "encrypted": true,
+          "encryptionType": "AES-256-GCM",
+          "encryptionSide": "server",
+          "dataSize": "45.7 KB"
+        },
+        {
+          "id": 4,
+          "fieldName": "analyticsReport.pdf",
+          "fieldType": "file",
+          "destination": "User Download",
+          "encrypted": true,
+          "encryptionType": "AES-256-GCM",
+          "encryptionSide": "client",
+          "dataSize": "1.2 MB"
+        },
+        {
+          "id": 5,
+          "fieldName": "monthlyReport.xlsx",
+          "fieldType": "file",
+          "destination": "User Download",
+          "encrypted": true,
+          "encryptionType": "AES-256-GCM",
+          "encryptionSide": "server",
+          "dataSize": "850 KB"
+        },
+        {
+          "id": 6,
+          "fieldName": "sessionToken",
+          "fieldType": "string",
+          "destination": "Client",
+          "encrypted": true,
+          "encryptionType": "Kyber-768",
+          "encryptionSide": "server",
+          "dataSize": "128 B"
+        }
+      ]
+    },
+    "webServerConfig": {
+      "ssl_enabled": true,
+      "tls_version": "TLSv1.3",
+      "certificate_path": "/etc/ssl/certs/demo-shop.crt",
+      "ciphers": [
+        "TLS_AES_256_GCM_SHA384",
+        "TLS_CHACHA20_POLY1305_SHA256"
+      ]
+    },
+    "connectionStatus": "offline",
+    "lastConnectionCheck": "2025-11-18T23:55:27.311954"
+  },
+  "44c3142ad13e": {
+    "id": "44c3142ad13e",
+    "name": "Test Server AWS",
+    "url": "http://18.215.149.80",
+    "description": "",
+    "icon": "\ud83d\udda5\ufe0f",
+    "ssh": {
+      "host": "18.215.149.80",
+      "port": 22,
+      "username": "ubuntu",
+      "authMethod": "key"
+    },
+    "connectionStatus": "online",
+    "lastConnectionCheck": "2025-11-22T16:55:07.643933",
+    "status": "active",
+    "createdAt": "2025-11-18T23:54:29.711931",
+    "lastUpdated": "2025-11-19T15:16:17.122166",
+    "nginx_sites": [
+      {
+        "site_name": "default",
+        "enabled_path": "/etc/nginx/sites-enabled/default",
+        "available_path": "/etc/nginx/sites-available/default",
+        "is_symlink": true,
+        "symlink_target": "/etc/nginx/sites-available/default",
+        "server_names": [
+          "_",
+          "example.com"
+        ],
+        "ports": [
+          80,
+          443
+        ],
+        "ssl_enabled": true,
+        "certificate_path": "/etc/ssl/certs/ny_paudyals_com_ev_1763480043.crt",
+        "certificate_key_path": "/etc/ssl/private/ny_paudyals_com_ev_1763480043.key",
+        "ssl_protocols": [
+          "TLSv1.3"
+        ],
+        "ciphers": [
+          "TLS_AES_256_GCM_SHA384",
+          "TLS_AES_128_GCM_SHA256",
+          "TLS_CHACHA20_POLY1305_SHA256"
+        ],
+        "tls_version": "TLS 1.3",
+        "cipher_preference": "CHACHA20-POLY1305",
+        "root_directory": "/var/www/html",
+        "locations": [
+          "/",
+          "~ \\.php$",
+          "~ /\\.ht",
+          "/"
+        ],
+        "certificate_info": {
+          "validation_level": "EV",
+          "coverage": "multi",
+          "key_algorithm": "ECDSA",
+          "domains": [
+            "ny.paudyals.com",
+            "www.ny.paudyals.com",
+            "api.ny.paudyals.com"
+          ],
+          "issuer": "QuantumGuard Certificate Authority",
+          "valid_from": "Nov 18 15:34:03 2025 GMT",
+          "valid_to": "Nov 18 15:34:03 2026 GMT",
+          "key_size": 256
+        },
+        "running_application": {
+          "process_name": "nginx",
+          "pid": "31697",
+          "user": "root",
+          "port": 80,
+          "protocol": "TCP",
+          "detection_method": "lsof",
+          "is_proxied": false
+        },
+        "proxy_passes": [],
+        "proxy_applications": []
+      },
+      {
+        "site_name": "ny.paudyals.com",
+        "enabled_path": "/etc/nginx/sites-enabled/ny.paudyals.com",
+        "available_path": "/etc/nginx/sites-available/ny.paudyals.com",
+        "is_symlink": true,
+        "symlink_target": "/etc/nginx/sites-available/ny.paudyals.com",
+        "server_names": [
+          "ny.paudyals.com",
+          "ny.paudyals.com"
+        ],
+        "ports": [
+          80,
+          443
+        ],
+        "ssl_enabled": true,
+        "certificate_path": "/etc/letsencrypt/live/ny.paudyals.com-v2/fullchain.pem",
+        "certificate_key_path": "/etc/letsencrypt/live/ny.paudyals.com-v2/privkey.pem",
+        "ssl_protocols": [],
+        "ciphers": [],
+        "tls_version": null,
+        "cipher_preference": null,
+        "root_directory": null,
+        "locations": [
+          "/"
+        ],
+        "certificate_info": {
+          "validation_level": "DV",
+          "coverage": "single",
+          "key_algorithm": "RSA",
+          "domains": [],
+          "issuer": "",
+          "valid_from": null,
+          "valid_to": null,
+          "key_size": null
+        },
+        "running_application": {
+          "process_name": "nginx",
+          "pid": "31697",
+          "user": "root",
+          "port": 80,
+          "protocol": "TCP",
+          "detection_method": "lsof",
+          "is_proxied": false
+        },
+        "proxy_passes": [
+          "http://127.0.0.1:3000"
+        ],
+        "proxy_applications": []
+      },
+      {
+        "site_name": "nybackend.paudyals.com",
+        "enabled_path": "/etc/nginx/sites-enabled/nybackend.paudyals.com",
+        "available_path": "/etc/nginx/sites-available/nybackend.paudyals.com",
+        "is_symlink": true,
+        "symlink_target": "/etc/nginx/sites-available/nybackend.paudyals.com",
+        "server_names": [
+          "nybackend.paudyals.com",
+          "nybackend.paudyals.com"
+        ],
+        "ports": [
+          80,
+          443
+        ],
+        "ssl_enabled": true,
+        "certificate_path": "/etc/letsencrypt/live/ny.paudyals.com/fullchain.pem",
+        "certificate_key_path": "/etc/letsencrypt/live/ny.paudyals.com/privkey.pem",
+        "ssl_protocols": [],
+        "ciphers": [],
+        "tls_version": null,
+        "cipher_preference": null,
+        "root_directory": null,
+        "locations": [
+          "/"
+        ],
+        "certificate_info": {
+          "validation_level": "DV",
+          "coverage": "single",
+          "key_algorithm": "RSA",
+          "domains": [],
+          "issuer": "",
+          "valid_from": null,
+          "valid_to": null,
+          "key_size": null
+        },
+        "running_application": {
+          "process_name": "nginx",
+          "pid": "31697",
+          "user": "root",
+          "port": 80,
+          "protocol": "TCP",
+          "detection_method": "lsof",
+          "is_proxied": false
+        },
+        "proxy_passes": [
+          "http://127.0.0.1:8000"
+        ],
+        "proxy_applications": [
+          {
+            "process_name": "python3",
+            "pid": "16425",
+            "user": "ubuntu",
+            "port": 8000,
+            "protocol": "TCP",
+            "detection_method": "lsof",
+            "proxy_url": "http://127.0.0.1:8000",
+            "is_proxied": true
+          }
+        ]
+      }
+    ],
+    "server_info": {
+      "hostname": "ip-172-31-18-35",
+      "os": "Linux ip-172-31-18-35 6.8.0-1040-aws #42~22.04.1-Ubuntu SMP Wed Sep 24 10:26:57 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux",
+      "uptime": "up 1 day, 28 minutes",
+      "nginx_installed": true,
+      "nginx_path": "/usr/sbin/nginx",
+      "nginx_version": "nginx version: nginx/1.18.0 (Ubuntu)"
+    }
+  }
+}

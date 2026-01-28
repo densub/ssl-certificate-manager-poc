@@ -1,0 +1,213 @@
+.certificate-list {
+  width: 100%;
+}
+
+.list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.list-header h2 {
+  margin: 0;
+  color: #2d3748;
+  font-size: 2rem;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem;
+  color: #718096;
+}
+
+.empty-state p {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+}
+
+.certificates-grid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fill, minmax(500px, 1fr));
+}
+
+.certificate-card {
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.certificate-card:hover {
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  padding: 1.5rem;
+  background: #f7fafc;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.card-header:hover {
+  background: #edf2f7;
+}
+
+.card-title h3 {
+  margin: 0 0 0.5rem 0;
+  color: #2d3748;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.filename {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #718096;
+  font-family: monospace;
+}
+
+.card-status {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-end;
+}
+
+.status-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.status-healthy {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.status-warning {
+  background: #feebc8;
+  color: #7c2d12;
+}
+
+.status-critical {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.status-expired {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.security-score {
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.score-good {
+  background: #c6f6d5;
+  color: #22543d;
+}
+
+.score-fair {
+  background: #feebc8;
+  color: #7c2d12;
+}
+
+.score-poor {
+  background: #fed7d7;
+  color: #742a2a;
+}
+
+.card-body {
+  padding: 1.5rem;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.75rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.info-row:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.info-row .label {
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.info-row .value {
+  color: #2d3748;
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+.text-warning {
+  color: #d69e2e;
+  font-weight: 600;
+}
+
+.expanded-details {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #e2e8f0;
+}
+
+.issues-section,
+.recommendations-section {
+  margin-bottom: 1rem;
+}
+
+.issues-section h4,
+.recommendations-section h4 {
+  margin: 0 0 0.75rem 0;
+  color: #2d3748;
+  font-size: 1rem;
+}
+
+.issues-list,
+.recommendations-list {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.issue-item {
+  color: #e53e3e;
+  margin-bottom: 0.5rem;
+}
+
+.recommendation-item {
+  color: #4a5568;
+  margin-bottom: 0.5rem;
+}
+
+.card-actions {
+  padding: 1rem 1.25rem;
+  background: #f7fafc;
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.error-message {
+  padding: 1rem;
+  background: #fed7d7;
+  color: #742a2a;
+  border-radius: 8px;
+  text-align: center;
+}
